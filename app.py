@@ -154,12 +154,12 @@ with st.expander("ℹ️ Så fungerar kalkylen", expanded=False):
 **Inputs (gula fält):** Kommun, Tätort, Antal objekt, samt valfria överstyrningar.
 **Exempel:** välj kommun → tätort (eller 'Hel kommun') → antal objekt → lästsvaren visas automagiskt.
 
-- **Kvadrat Area / Cirkel Area / Diameter**: om du anger kvadrat-area (D8) används den via 4·area/π = cirkel-area.
-  Anger du cirkel-area (D9) används den direkt. Anger du diameter (D10) används den direkt.
-- **Vägfaktor (D13)**: Excel-verktyget ignorerar överstyring när en kommun är vald (kalkylens beteende).
+- **Kvadrat Area / Cirkel Area / Diameter**: om du anger kvadrat-area används den via 4·area/π = cirkel-area.
+  Anger du cirkel-area används den direkt. Anger du diameter används den direkt.
+- **Vägfaktor**: Excel-verktyget ignorerar överstyring när en kommun är vald (kalkylens beteende).
   Ange vägfaktor bara när ingen kommun är vald.
-- **Transfer (km) (D15)**: extra distans som läggs till i total reslängd.
-- **Snitthastighet (km/tim) (D19)**: kan överstyra kommunens värde.
+- **Transfer (km)**: extra distans som läggs till i total reslängd.
+- **Snitthastighet (km/tim)**: kan överstyra kommunens värde.
         """
     )
 
@@ -317,4 +317,4 @@ col_x1.download_button(
     use_container_width=True,
 )
 
-st.caption("Ver. 260921 · Baserat på Excel-kalkylmallen TSP Kalkylmall_260921_1_test.xlsx · Gratis hosting via Streamlit Community Cloud")
+st.caption("Ver. 260921")
