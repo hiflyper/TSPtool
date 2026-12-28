@@ -145,8 +145,7 @@ def compute(kommun_name, tort_name, antal, d8, d9, d10, d13, d15, d19):
 st.title("🧭 TSP-modell")
 st.caption(
     "Beräkning av schablon för restid och reslängd (Traveling Salesman Problem). "
-    "Används för kalkyler enligt situation 4 i Kalkylhandboken – Generella riktlinjer för reskostnader. "
-    "Version 260921 · Källa: TSP Kalkylmall"
+
 )
 
 with st.expander("ℹ️ Så fungerar kalkylen", expanded=False):
